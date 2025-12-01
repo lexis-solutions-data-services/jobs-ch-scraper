@@ -20,13 +20,30 @@ Automate job data extraction from Jobs.ch, Switzerland's leading job marketplace
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.7` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The Jobs.ch Scraper is a web scraping tool designed to extract job listings from jobs.ch. It was created to make it easier for job seekers, recruiters, and researchers to find and analyze available job opportunities in Switzerland's multilingual job market.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `jobs-ch-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
